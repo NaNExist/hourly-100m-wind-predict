@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Data and cache
+dataset/
+dataset_hourly/
+cache_data
+save/
+figure/
+backup/
+*.ckpt
+*.pt
+*.pth
+*.npy
+*.npz
+*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project scratch files
+optuna.db

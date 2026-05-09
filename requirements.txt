@@ -1,0 +1,6 @@
+numpy>=2.0
+torch>=2.0
+tqdm>=4.60
+xarray>=2024.0
+netCDF4>=1.6
+optuna>=4.0
